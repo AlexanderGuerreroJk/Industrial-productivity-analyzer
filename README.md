@@ -133,7 +133,7 @@ pip install -r requirements.txt
 Run the application using:
 
 ```bash
-python -m streamlit run app.py
+streamlit run app.py
 ```
 
 After execution, Streamlit provides a local URL in the terminal. Open that address in your web browser to access the application.
