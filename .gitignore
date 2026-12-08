@@ -1,0 +1,17 @@
+
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Configuración local
+.env
+.streamlit/secrets.toml
+
+# Archivos temporales
+*.log
+.DS_Store
